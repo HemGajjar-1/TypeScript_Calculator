@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "module": "ES2020",
+    "moduleResolution": "bundler",
+    "target": "ES6",
+    "lib": [
+      "ES6",
+      "DOM"
+    ],
+    "types": [],
+    "strict": true,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+  }
+}
